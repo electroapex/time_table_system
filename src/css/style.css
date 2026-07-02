@@ -743,12 +743,6 @@ button {
     gap: 4px;
 }
 
-@media (min-width: 640px) {
-    .schedule-meta {
-        display: flex;
-    }
-}
-
 .time-left {
     padding: 4px var(--sp-sm);
     background: var(--surface-container);
@@ -918,12 +912,6 @@ button {
 
 .fab:active {
     transform: scale(0.95);
-}
-
-@media (min-width: 768px) {
-    .fab {
-        display: none;
-    }
 }
 
 .nav-overlay {

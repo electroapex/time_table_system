@@ -1,4 +1,6 @@
-<?php include_once 'src/partials/header.php'; ?>
+<?php include_once 'src/partials/header.php';
+include_once "src/datasets/stats.php";
+?>
 <!-- Navigation Drawer -->
 <aside class="nav-drawer" id="nav-drawer">
     <div class="nav-brand">
@@ -114,58 +116,20 @@
         </section>
 
         <section class="stats-grid stagger-2">
-            <div class="stat-card glass-card">
-                <div class="glow"></div>
-                <div class="stat-head">
-                    <span>Total Subjects</span>
-                    <span class="material-symbols-outlined">auto_stories</span>
-                </div>
-                <div class="stat-body">
-                    <span class="stat-value">48</span>
-                    <span class="stat-badge"
-                    ><span class="material-symbols-outlined">trending_up</span>
-                4%</span
-                    >
-                </div>
-            </div>
+            <?php foreach ($stats as $stat): ?>
+                <div class="stat-card glass-card">
+                    <div class="glow"></div>
 
-            <div class="stat-card glass-card">
-                <div class="glow"></div>
-                <div class="stat-head">
-                    <span>Total Teachers</span>
-                    <span class="material-symbols-outlined">group</span>
-                </div>
-                <div class="stat-body">
-                    <span class="stat-value">124</span>
-                    <span class="stat-badge"
-                    ><span class="material-symbols-outlined">add</span> 2</span
-                    >
-                </div>
-            </div>
+                    <div class="stat-head">
+                        <span><?= $stat["title"] ?></span>
+                        <span class="material-symbols-outlined"><?= $stat["icon"] ?></span>
+                    </div>
 
-            <div class="stat-card glass-card">
-                <div class="glow"></div>
-                <div class="stat-head">
-                    <span>Total Classes</span>
-                    <span class="material-symbols-outlined">meeting_room</span>
+                    <div class="stat-body">
+                        <span class="stat-value"><?= $stat["value"] ?></span>
+                    </div>
                 </div>
-                <div class="stat-body">
-                    <span class="stat-value">32</span>
-                    <span class="stat-plain">Active Now</span>
-                </div>
-            </div>
-
-            <div class="stat-card glass-card">
-                <div class="glow"></div>
-                <div class="stat-head">
-                    <span>Today's Lectures</span>
-                    <span class="material-symbols-outlined">schedule</span>
-                </div>
-                <div class="stat-body">
-                    <span class="stat-value">12</span>
-                    <span class="stat-badge">Live: 3</span>
-                </div>
-            </div>
+            <?php endforeach; ?>
         </section>
 
         <section class="dashboard-area stagger-3">
@@ -213,5 +177,4 @@
     </button>
 </main>
 
-</body>
-</html>
+<?php include_once 'src/partials/footer.php'; ?>
