@@ -1,4 +1,4 @@
-<?php include_once 'src/partials/header.php';
+<?php include_once "src/partials/header.php";
 include_once "src/datasets/stats.php";
 ?>
 <!-- Navigation Drawer -->
@@ -122,7 +122,9 @@ include_once "src/datasets/stats.php";
 
                     <div class="stat-head">
                         <span><?= $stat["title"] ?></span>
-                        <span class="material-symbols-outlined"><?= $stat["icon"] ?></span>
+                        <span class="material-symbols-outlined"><?= $stat[
+                            "icon"
+                        ] ?></span>
                     </div>
 
                     <div class="stat-body">
@@ -177,4 +179,4 @@ include_once "src/datasets/stats.php";
     </button>
 </main>
 
-<?php include_once 'src/partials/footer.php'; ?>
+<?php include_once "src/partials/footer.php"; ?>
