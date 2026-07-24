@@ -1,0 +1,21 @@
+:root {
+  --bg: linear-gradient(160deg, #060e1a 0%, #0a1628 40%, #061020 100%);
+  --bg-solid: #060e1a;
+  --panel-2: linear-gradient(145deg, #142540 0%, #102035 100%);
+  --modal-bg: linear-gradient(145deg, #0f1c30 0%, #0b1525 100%);
+  --card-bg: linear-gradient(145deg, #0f1c30 0%, #0c1828 100%);
+  --tt-item-bg: linear-gradient(145deg, #0b1525 0%, #081220 100%);
+  --border: #1e3a5a;
+  --border-2: #2a4a6e;
+  --text: #e4ecf4;
+  --text-2: #a0b4cc;
+  --muted: #5a7a9a;
+  --primary: #1abfe0;
+  --primary-dim: rgba(26, 191, 224, 0.12);
+  --primary-glow: rgba(26, 191, 224, 0.28);
+  --accent: #5eead4;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --radius-xs: 8px;
+  --transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}

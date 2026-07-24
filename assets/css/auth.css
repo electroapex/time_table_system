@@ -1,0 +1,206 @@
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+  font-size: inherit;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 14px;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  width: 100%;
+  outline: none;
+  transition:
+    border-color var(--transition),
+    box-shadow var(--transition);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-dim);
+}
+
+::selection {
+  background: var(--primary-glow);
+  color: var(--text);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-2);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ── Auth ───────────────────────────────────────── */
+
+.auth {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(
+      800px 500px at 15% -10%,
+      rgba(26, 191, 224, 0.2),
+      transparent
+    ),
+    radial-gradient(
+      600px 400px at 85% 110%,
+      rgba(94, 234, 212, 0.1),
+      transparent
+    ),
+    linear-gradient(160deg, #060e1a 0%, #0a1628 40%, #061020 100%);
+}
+
+.auth .card {
+  width: 100%;
+  max-width: 420px;
+  padding: 32px;
+  background: var(--modal-bg);
+  box-shadow: 0 12px 40px -8px rgba(0, 0, 0, 0.7);
+}
+
+.auth h1 {
+  font-size: 24px;
+  margin: 10px 0 6px;
+}
+
+.auth p.hint {
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+  margin: 0 0 20px;
+}
+
+.auth .field {
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth label {
+  font-size: 11px;
+  color: var(--muted);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.auth .demo {
+  margin-top: 16px;
+  padding: 12px 14px;
+  background: var(--tt-item-bg);
+  border: 1px dashed var(--border-2);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* ── Buttons ────────────────────────────────────── */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 13px;
+  background: linear-gradient(
+    135deg,
+    rgba(26, 191, 224, 0.1),
+    rgba(244, 114, 182, 0.06)
+  );
+  border: 1px solid var(--border);
+  color: var(--text);
+  transition: all var(--transition);
+}
+
+.btn:hover {
+  border-color: var(--border-2);
+  background: linear-gradient(
+    135deg,
+    rgba(26, 191, 224, 0.18),
+    rgba(244, 114, 182, 0.1)
+  );
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, #1abfe0, #f472b6);
+  border-color: transparent;
+  color: #fff;
+  box-shadow:
+    0 4px 16px -4px rgba(26, 191, 224, 0.4),
+    0 4px 16px -4px rgba(244, 114, 182, 0.2);
+}
+
+.btn.primary:hover {
+  box-shadow:
+    0 6px 24px -4px rgba(26, 191, 224, 0.5),
+    0 6px 24px -4px rgba(244, 114, 182, 0.3);
+  background: linear-gradient(135deg, #5eead4, #f9a8d4);
+}
+
+.btn.block {
+  width: 100%;
+  justify-content: center;
+  margin-top: 8px;
+  padding: 12px;
+}
+
+/* ── Cards ──────────────────────────────────────── */
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  transition:
+    border-color var(--transition),
+    box-shadow var(--transition);
+}
+
+.card:hover {
+  border-color: var(--border-2);
+  box-shadow: 0 4px 20px rgba(26, 191, 224, 0.06);
+}

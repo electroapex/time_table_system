@@ -7,8 +7,7 @@ import sys
 from pathlib import Path
 
 # Root directory of your project (where this script is located)
-PROJECT_DIR = Path(__file__).resolve().parent / "app"
-
+PROJECT_DIR = Path(__file__).resolve().parent / "."
 # File extensions to format
 EXTENSIONS = {
     ".php",
