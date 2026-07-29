@@ -4,8 +4,8 @@
     background: var(--panel-2);
     border-right: 1.5px solid var(--border-2);  
 }
-.sidebar-tilte{
-    height: 100px;
+.sidebar-title{
+    height: 150px;
     width: 100%;
     background: inherit;
     border-bottom: 1.5px solid var(--border-2); 
