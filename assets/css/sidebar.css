@@ -1,0 +1,12 @@
+.sidebar{
+    width: 20%;
+    height: 2000px;
+    background: var(--panel-2);
+    border-right: 1.5px solid var(--border-2);  
+}
+.sidebar-tilte{
+    height: 100px;
+    width: 100%;
+    background: inherit;
+    border-bottom: 1.5px solid var(--border-2); 
+}
