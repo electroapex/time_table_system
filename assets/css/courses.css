@@ -1,0 +1,11 @@
+.courses{
+    width: 100%;
+    display: flex;
+    min-height: 100vh;
+}
+.major{
+    width: 80%;
+    margin-left: 20%;     
+    margin-top: 70px;     
+    min-height: calc(100vh - 70px);
+}
