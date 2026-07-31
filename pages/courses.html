@@ -10,32 +10,37 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap"
-      rel="stylesheet"/>
+      rel="stylesheet"
+    />
     <link
-    rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
   </head>
   <body>
     <!------------------ Navbar ---------------->
     <header>
-      <div class="navbar">
-        <div class="search-box">
-          <div class="input-search">
-            <input type="text" placeholder="Search anything...">
+      <nav>
+        <div class="navbar">
+          <div class="search-box">
+            <div class="input-search">
+              <input type="text" placeholder="Search anything..." />
+            </div>
+            <div class="search-icon">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
           </div>
-          <div class="search-icon">
-            <i class="fa-solid fa-magnifying-glass"></i>
+          <div class="notification small-box">
+            <i class="fa-regular fa-bell"></i>
+          </div>
+          <div class="settings small-box">
+            <i class="fa-solid fa-cog"></i>
+          </div>
+          <div class="profile-icon small-box">
+            <i class="fa-regular fa-circle-user"></i>
           </div>
         </div>
-        <div class="notification small-box">
-          <i class="fa-regular fa-bell"></i>
-        </div>
-        <div class="settings small-box">
-          <i class="fa-solid fa-cog"></i>
-        </div>
-        <div class="profile-icon small-box">
-          <i class="fa-regular fa-circle-user"></i>
-        </div>
-      </div>
+      </nav>
     </header>
     <!------------------ Sidebar ---------------->
     <main class="courses">
@@ -47,65 +52,13 @@
             <h4>Timetable Suite</h4>
           </div>
         </div>
-      <!----------------- SCROLLABLE NAV AREA ---------------->
-      <nav class="sidebar-nav">
+        <!----------------- SCROLLABLE NAV AREA ---------------->
+      </aside>
 
-    <!-- MAIN SECTION -->
-    <div class="nav-group">
-      <div class="nav-heading">MAIN</div>
-      <ul>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Dashboard</a></li>
-      </ul>
-    </div>
-
-    <!-- ACADEMIC SECTION -->
-    <div class="nav-group">
-      <div class="nav-heading">ACADEMIC</div>
-      <ul>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Teachers</a></li>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Students</a></li>
-        <li class="sidebar-description"><a href="#" class="nav-link active"><span class="dot">•</span> Courses</a></li>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Subjects</a></li>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Departments</a></li>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Classes</a></li>
-      </ul>
-    </div>
-
-    <!-- INFRASTRUCTURE SECTION -->
-    <div class="nav-group">
-      <div class="nav-heading">INFRASTRUCTURE</div>
-      <ul>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Buildings</a></li>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Rooms</a></li>
-      </ul>
-    </div>
-
-    <!-- SCHEDULING SECTION -->
-    <div class="nav-group">
-      <div class="nav-heading">SCHEDULING</div>
-      <ul>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Timetable Builder</a></li>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Timetable Viewer</a></li>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Time Slots</a></li>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Holidays</a></li>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Semesters</a></li>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Academic Sessions</a></li>
-      </ul>
-    </div>
-
-    <!-- SYSTEM SECTION -->
-    <div class="nav-group">
-      <div class="nav-heading">SYSTEM</div>
-      <ul>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Reports</a></li>
-        <li class="sidebar-description"><a href="#" class="nav-link"><span class="dot">•</span> Notifications</a></li>
-      </ul>
-    </div>
-    </nav>
-    </aside>
-
-    <!-- MAJOR SECTION -->
-    <div class="major"></div>
+      <!-- MAJOR SECTION -->
+      <div class="major"></div>
     </main>
+
+    <script src="../assets/js/sidebarItems.js"></script>
   </body>
 </html>
