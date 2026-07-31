@@ -1,22 +1,25 @@
 .sidebar {
   width: 17%;
-  height: calc(100vh - 70px);
+  height: 100%;
   background: var(--tt-item-bg);
   border-right: 1.5px solid var(--border-2);
   display: flex;
   flex-direction: column;
-  position: fixed;
-  top: 50px;
-  overflow: auto;
+  flex-shrink: 0;
+  overflow: hidden;
 }
 /*----------------Main Header / Sidebar------------------*/
 .sidebar-header {
-  height: 10vh;
+  height: 100px;
   width: 100%;
   background: var(--tt-item-bg);
   border-bottom: 1.5px solid var(--border-2);
   display: flex;
-  padding: 20px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  flex-shrink: 0;
 }
 .sidebar-icon {
   height: 50px;
