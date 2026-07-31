@@ -128,7 +128,7 @@ const ACADEMIC_MANAGEMENT_DATA = [
   },
 ];
 
-const sidebar = document.querySelector(".sidebar");
+const sidebar = document.querySelector(".sidebar-nav");
 
 ACADEMIC_MANAGEMENT_DATA.forEach((section) => {
   const navGroup = document.createElement("div");

@@ -1,19 +1,21 @@
 .app-layout {
   display: flex;
-  flex-direction: column; 
-  height: 100vh;          
+  flex-direction: column;
+  height: 100vh;
   width: 100vw;
-  overflow: hidden;       
+  overflow: hidden;
 }
-.courses-body{
+
+.courses-body {
   width: 100%;
   display: flex;
   flex: 1;
   overflow: hidden;
 }
+
 .major {
-  flex: 1;          
+  flex: 1;
   height: 100%;
-  overflow-y: auto; 
+  overflow-y: auto;
   padding: 24px;
 }
