@@ -22,33 +22,143 @@
       <!------------------ Navbar ---------------->
 
       <header class="navbar">
-        <div class="search-box">
-          <div class="input-search">
-            <input type="text" placeholder="Search anything..." />
+        <div class="left-section">
+          <div class="icon">C</div>
+          <div class="icon-heading">
+            <h4>Chronos</h4>
+            <h5>Timetable Suite</h5>
           </div>
-          <div class="search-icon">
-            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+        <div class="middle-section">
+          <div class="search-box">
+            <div class="input-search">
+              <input type="text" placeholder="Search anything..." />
+            </div>
+            <div class="search-icon">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
           </div>
         </div>
-        <div class="notification small-box">
-          <i class="fa-regular fa-bell"></i>
-        </div>
-        <div class="settings small-box">
-          <i class="fa-solid fa-cog"></i>
-        </div>
-        <div class="profile-icon small-box">
-          <i class="fa-regular fa-circle-user"></i>
+
+        <div class="right-section">
+          <div class="notification small-box">
+            <i class="fa-regular fa-bell"></i>
+          </div>
+          <div class="settings small-box">
+            <i class="fa-solid fa-cog"></i>
+          </div>
+          <div class="profile-icon small-box">
+            <i class="fa-regular fa-circle-user"></i>
+          </div>
         </div>
       </header>
 
       <!------------------ Sidebar ---------------->
-      <div class="courses-body">
+      <div class="container-body">
         <aside class="sidebar">
           <nav class="sidebar-nav"></nav>
         </aside>
 
         <!-- MAJOR SECTION -->
-        <main class="major"></main>
+        <main class="body-major">
+          <!------------------ body-major-head ---------------->
+          <div class="body-major-head">
+            <div class="courses-container">
+              <div class="courses">Courses</div>
+              <div class="programs">
+                <p>Programs offered by the institution</p>
+              </div>
+            </div>
+            <div class="add-courses">+ Add Courses</div>
+          </div>
+
+          <!------------------ Search Section ---------------->
+          <div class="courses-search">
+            <div class="search-box">
+              <div class="input-search">
+                <input type="text" placeholder="Search anything..." />
+              </div>
+              <div class="search-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- TABLE CONTAINER CARD -->
+          <div class="table-card">
+            <table class="courses-table">
+              <thead>
+                <tr>
+                  <th>NAME</th>
+                  <th>DEPARTMENT</th>
+                  <th>DURATION</th>
+                  <th>SEMESTERS</th>
+                  <th>STUDENTS</th>
+                  <th class="text-right">ACTIONS</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="course-name">B.Sc Computer Science</div>
+                    <div class="course-code">BSCS</div>
+                  </td>
+                  <td>Computer Science</td>
+                  <td>3 years</td>
+                  <td>6</td>
+                  <td>220</td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="course-name">B.Sc Mathematics</div>
+                    <div class="course-code">BSMATH</div>
+                  </td>
+                  <td>Mathematics</td>
+                  <td>3 years</td>
+                  <td>6</td>
+                  <td>140</td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="course-name">B.Sc Physics</div>
+                    <div class="course-code">BSPHY</div>
+                  </td>
+                  <td>Physics</td>
+                  <td>3 years</td>
+                  <td>6</td>
+                  <td>110</td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="course-name">BBA</div>
+                    <div class="course-code">BBA</div>
+                  </td>
+                  <td>Business Studies</td>
+                  <td>3 years</td>
+                  <td>6</td>
+                  <td>180</td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </main>
       </div>
     </div>
 

@@ -1,3 +1,4 @@
+/*------------------ Courses Basic Layout ------------------*/
 .app-layout {
   display: flex;
   flex-direction: column;
@@ -5,17 +6,169 @@
   width: 100vw;
   overflow: hidden;
 }
-
-.courses-body {
+.container-body {
   width: 100%;
   display: flex;
   flex: 1;
   overflow: hidden;
 }
-
-.major {
+.body-major {
   flex: 1;
   height: 100%;
   overflow-y: auto;
-  padding: 24px;
+  padding: 35px;
+  padding-top: 20px;
+  background: var(--modal-bg);
+  cursor: default;
+  position: relative;
+}
+/*---------------- Courses body-major-head --------------------*/
+.body-major-head{
+  width: 100%;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.courses-container{
+  height: 110px;
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+}
+.courses{
+  height: 90px;
+  width: 300px;
+  display: flex;
+  align-items: flex-end;
+  color: var(--text);
+  font-weight: 800;
+  font-size: 3em;
+}
+.add-courses{
+  height: 60px;
+  width: 180px;
+  background: var(--icons-bg);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+  font-weight: 800;
+  font-size: 1.3em;
+  align-self: flex-end;
+}
+.add-courses:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(240, 147, 251, 0.4);
+}
+.programs{
+  height: 40px;
+  font-size: 1.5em;
+  color: var(--text-2);
+  align-items: flex-start;
+  width: 400px;
+}
+/*---------------- Courses Search Section --------------------*/
+.courses-search{
+  height: 60px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.courses-search .search-box{
+  height: 42px;
+  width: 400px;
+}
+.courses-search .input-search input{
+  font-size: 17px;
+}
+.courses-search .search-icon{
+  font-size: 16px;
+}
+/*---------------- TABLE CONTAINER CARD --------------------*/
+.table-card {
+  width: 100%;
+  background: var(--tt-item-bg);
+  border: 1.5px solid var(--border-2);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-top: 20px;
+  position: relative;
+  z-index: 1;
+}
+.courses-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.courses-table th {
+  padding: 16px 20px;
+  font-size: 1.2em;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  border-bottom: 1.5px solid var(--border-2);
+  color: var(--text-2);
+}
+.courses-table td {
+  padding: 16px 20px;
+  font-size: 1em;
+  color: var(--text-2);
+  border-bottom: 1px solid var(--border-2);
+  vertical-align: middle;
+}
+.courses-table tbody tr:last-child td {
+  border-bottom: none; 
+}
+.courses-table tbody tr {
+  background-color: var(--table-tr);
+  transition: background-color 0.2s ease;
+}
+.courses-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+.course-name {
+  color: var(--text);
+  font-weight: 600;
+  font-size: 1.15em;
+  margin-bottom: 2px;
+}
+.course-code {
+  font-size: 0.95em;
+  font-weight: 500;
+}
+.btn-action {
+  background: transparent;
+  border: 1.5px solid var(--tbl-btn-border);
+  border-radius: var(--radius-xs, 6px);
+  padding: 6px 14px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-left: 6px;
+  transition: all 0.2s ease;
+  position: relative;
+  z-index: 10;        
+  cursor: pointer;   
+  pointer-events: auto;
+}
+/* Edit Button */
+.btn-edit {
+  color: var(--btn-edit);
+  border-color: var(--btn-edit-border);
+}
+.btn-edit:hover {
+  background: var(--btn-ed-active-bg);
+  border-color: var(--btn-ed-border);
+  color: var(--btn-ed-active);
+}
+/* Delete Button */
+.btn-delete {
+  color: var(--btn-delete);
+  border-color: var(--btn-delete-border);
+}
+.btn-delete:hover {
+  background: var(--btn-dlt-active-bg);
+  border-color: var(--btn-dlt-border);
+  color: var(--btn-dlt-active);
 }

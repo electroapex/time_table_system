@@ -28,7 +28,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #22d3ee 20%, #00f2fe 60%, #34d399 100%);
+  background: var(--icons);
   color: var(--text);
   font-size: 2rem;
   font-weight: 700;
@@ -88,11 +88,11 @@
 
 .nav-heading {
   margin: 0 12px 8px;
-  font-size: 0.75rem;
+  font-size: 0.95rem;
   font-weight: 700;
   letter-spacing: 1px;
   text-transform: uppercase;
-  color: #486581;
+  color: var(--sidenav-heading);
 }
 
 .sidebar-description {
@@ -108,15 +108,15 @@
   border: 1px solid transparent;
   border-radius: var(--radius-sm);
   color: var(--text-2);
-  font-size: 0.95rem;
+  font-size: 1rem;
   font-weight: 600;
   text-decoration: none;
   transition: all 0.2s ease;
 }
 
 .dot {
-  font-size: 0.9rem;
-  color: #486581;
+  font-size: 1.5rem;
+  color: var(--bullet-dot);
   transition: color 0.2s ease;
 }
 
