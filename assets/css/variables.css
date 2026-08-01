@@ -16,8 +16,13 @@
   --accent: #5eead4;
   --sidenav-heading: #486581;
   --bullet-dot: #486581;
-  --icons: linear-gradient(135deg, #22d3ee 20%, #00f2fe 60%, #34d399 100%);
-  --icons-bg: linear-gradient(135deg, #00f2fe 0%, #4facfe 40%, rgb(174, 49, 132) 100%);
+  --icons: linear-gradient(135deg, #19b5a7 20%, #09ac9e 60%, #34d399 100%);
+  --icons-bg: linear-gradient(
+    135deg,
+    #00f2fe 0%,
+    #4facfe 40%,
+    rgb(174, 49, 132) 100%
+  );
   --table-tr: linear-gradient(145deg, #0d1a2d 0%, #081220 100%);
   --tbl-btn-border: rgba(255, 255, 255, 0.12);
   --btn-edit: #a5f3fc;
