@@ -3,7 +3,7 @@ h2,
 h3,
 h4,
 h5 {
-  font-family: "Space Grotesk", sans-serif;
+  font-family: var(--font-heading);
   font-weight: 700;
   text-align: center;
   letter-spacing: -0.02em;
@@ -28,7 +28,7 @@ input,
 select,
 textarea {
   font-family: inherit;
-  font-size: 14px;
+  font-size: var(--font-size-base);
   background: var(--panel-2);
   border: 1px solid var(--border);
   color: var(--text);
@@ -72,18 +72,7 @@ textarea:focus {
   display: grid;
   place-items: center;
   padding: 24px;
-  background:
-    radial-gradient(
-      800px 500px at 15% -10%,
-      rgba(26, 191, 224, 0.2),
-      transparent
-    ),
-    radial-gradient(
-      600px 400px at 85% 110%,
-      rgba(94, 234, 212, 0.1),
-      transparent
-    ),
-    linear-gradient(160deg, #060e1a 0%, #0a1628 40%, #061020 100%);
+  background: var(--auth-bg);
 }
 
 .auth .card {
@@ -91,7 +80,7 @@ textarea:focus {
   max-width: 420px;
   padding: 32px;
   background: var(--modal-bg);
-  box-shadow: 0 12px 40px -8px rgba(0, 0, 0, 0.7);
+  box-shadow: var(--auth-card-shadow);
 }
 
 .auth h1 {
@@ -141,11 +130,7 @@ textarea:focus {
   border-radius: var(--radius-sm);
   font-weight: 600;
   font-size: 13px;
-  background: linear-gradient(
-    135deg,
-    rgba(26, 191, 224, 0.1),
-    rgba(244, 114, 182, 0.06)
-  );
+  background: var(--btn-bg);
   border: 1px solid var(--border);
   color: var(--text);
   transition: all var(--transition);
@@ -153,11 +138,7 @@ textarea:focus {
 
 .btn:hover {
   border-color: var(--border-2);
-  background: linear-gradient(
-    135deg,
-    rgba(26, 191, 224, 0.18),
-    rgba(244, 114, 182, 0.1)
-  );
+  background: var(--btn-bg-hover);
   transform: translateY(-1px);
 }
 
@@ -166,19 +147,15 @@ textarea:focus {
 }
 
 .btn.primary {
-  background: linear-gradient(135deg, #1abfe0, #f472b6);
+  background: var(--btn-primary-bg);
   border-color: transparent;
-  color: #fff;
-  box-shadow:
-    0 4px 16px -4px rgba(26, 191, 224, 0.4),
-    0 4px 16px -4px rgba(244, 114, 182, 0.2);
+  color: var(--btn-primary-color);
+  box-shadow: var(--btn-primary-shadow);
 }
 
 .btn.primary:hover {
-  box-shadow:
-    0 6px 24px -4px rgba(26, 191, 224, 0.5),
-    0 6px 24px -4px rgba(244, 114, 182, 0.3);
-  background: linear-gradient(135deg, #5eead4, #f9a8d4);
+  box-shadow: var(--btn-primary-shadow-hover);
+  background: var(--btn-primary-bg-hover);
 }
 
 .btn.block {
@@ -202,5 +179,5 @@ textarea:focus {
 
 .card:hover {
   border-color: var(--border-2);
-  box-shadow: 0 4px 20px rgba(26, 191, 224, 0.06);
+  box-shadow: var(--card-hover-shadow);
 }

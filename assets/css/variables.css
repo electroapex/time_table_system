@@ -1,21 +1,45 @@
 :root {
+  /*=========================================================
+    Colors & Surfaces
+  ==========================================================*/
+  /* -- Page / App background */
   --bg: linear-gradient(160deg, #060e1a 0%, #0a1628 40%, #061020 100%);
   --bg-solid: #060e1a;
+
+  /* -- Panel / surface gradients */
   --panel-2: linear-gradient(145deg, #142540 0%, #102035 100%);
   --modal-bg: linear-gradient(145deg, #0f1c30 0%, #0b1525 100%);
   --card-bg: linear-gradient(145deg, #0f1c30 0%, #0c1828 100%);
   --tt-item-bg: linear-gradient(145deg, #0b1525 0%, #081220 100%);
+  --table-tr: linear-gradient(145deg, #0d1a2d 0%, #081220 100%);
+
+  /* -- Borders */
   --border: #1e3a5a;
   --border-2: #2a4a6e;
+
+  /* -- Radii */
+  --radius: 16px;
+  --radius-sm: 10px;
+  --radius-xs: 8px;
+
+  /*=========================================================
+    Text
+  ==========================================================*/
   --text: #e4ecf4;
   --text-2: #a0b4cc;
   --muted: #5a7a9a;
+  --sidenav-heading: #486581;
+  --bullet-dot: #486581;
+
+  /*=========================================================
+    Brand / Accent
+  ==========================================================*/
   --primary: #1abfe0;
   --primary-dim: rgba(26, 191, 224, 0.12);
   --primary-glow: rgba(26, 191, 224, 0.28);
+  --primary-soft: rgba(26, 191, 224, 0.04);
+  --primary-border-soft: rgba(26, 191, 224, 0.35);
   --accent: #5eead4;
-  --sidenav-heading: #486581;
-  --bullet-dot: #486581;
   --icons: linear-gradient(135deg, #19b5a7 20%, #09ac9e 60%, #34d399 100%);
   --icons-bg: linear-gradient(
     135deg,
@@ -23,7 +47,10 @@
     #4facfe 40%,
     rgb(174, 49, 132) 100%
   );
-  --table-tr: linear-gradient(145deg, #0d1a2d 0%, #081220 100%);
+
+  /*=========================================================
+    Table Buttons
+  ==========================================================*/
   --tbl-btn-border: rgba(255, 255, 255, 0.12);
   --btn-edit: #a5f3fc;
   --btn-edit-border: rgba(34, 211, 238, 0.25);
@@ -35,8 +62,137 @@
   --btn-dlt-active: #ffffff;
   --btn-dlt-active-bg: rgba(248, 113, 113, 0.15);
   --btn-dlt-border: #f87171;
-  --radius: 16px;
-  --radius-sm: 10px;
-  --radius-xs: 8px;
+
+  /*=========================================================
+    Motion
+  ==========================================================*/
   --transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /*=========================================================
+    Typography
+  ==========================================================*/
+  --font-primary: "Poppins", "DM Sans", sans-serif;
+  --font-heading: "Space Grotesk", "Poppins", sans-serif;
+  --font-body: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-size-base: 14px;
+  --line-height-base: 1.5;
+
+  /*=========================================================
+    Body Background Glow
+  ==========================================================*/
+  --body-glow: radial-gradient(
+      ellipse at 15% 0%,
+      rgba(26, 191, 224, 0.08),
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 85% 100%,
+      rgba(94, 234, 212, 0.05),
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 50% 50%,
+      rgba(10, 22, 40, 0.6),
+      transparent 80%
+    );
+
+  /*=========================================================
+    Auth & Buttons
+  ==========================================================*/
+  --auth-bg: radial-gradient(
+      800px 500px at 15% -10%,
+      rgba(26, 191, 224, 0.2),
+      transparent
+    ),
+    radial-gradient(
+      600px 400px at 85% 110%,
+      rgba(94, 234, 212, 0.1),
+      transparent
+    ),
+    linear-gradient(160deg, #060e1a 0%, #0a1628 40%, #061020 100%);
+  --auth-card-shadow: 0 12px 40px -8px rgba(0, 0, 0, 0.7);
+  --btn-bg: linear-gradient(
+    135deg,
+    rgba(26, 191, 224, 0.1),
+    rgba(244, 114, 182, 0.06)
+  );
+  --btn-bg-hover: linear-gradient(
+    135deg,
+    rgba(26, 191, 224, 0.18),
+    rgba(244, 114, 182, 0.1)
+  );
+  --btn-primary-bg: linear-gradient(135deg, #1abfe0, #f472b6);
+  --btn-primary-bg-hover: linear-gradient(135deg, #5eead4, #f9a8d4);
+  --btn-primary-color: #ffffff;
+  --btn-primary-shadow: 0 4px 16px -4px rgba(26, 191, 224, 0.4),
+    0 4px 16px -4px rgba(244, 114, 182, 0.2);
+  --btn-primary-shadow-hover: 0 6px 24px -4px rgba(26, 191, 224, 0.5),
+    0 6px 24px -4px rgba(244, 114, 182, 0.3);
+  --card-hover-shadow: 0 4px 20px rgba(26, 191, 224, 0.06);
+
+  /*=========================================================
+    Courses Page
+  ==========================================================*/
+  --add-course-shadow: 0 6px 20px rgba(240, 147, 251, 0.4);
+  --table-stripe: rgba(0, 0, 0, 0.18);
+  --table-row-hover: rgba(255, 255, 255, 0.03);
+
+  /*=========================================================
+    Navbar
+  ==========================================================*/
+  /* -- Layout */
+  --navbar-height: 80px;
+  --navbar-padding-x: 24px;
+  --navbar-gap: 15px;
+
+  /* -- Surface */
+  --navbar-bg: linear-gradient(
+    180deg,
+    rgba(13, 26, 44, 0.96) 0%,
+    rgba(8, 18, 32, 0.96) 100%
+  );
+  --navbar-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
+  --navbar-accent-line: linear-gradient(
+    90deg,
+    transparent,
+    var(--primary),
+    var(--accent),
+    transparent
+  );
+
+  /* -- Brand / logo */
+  --navbar-logo-size: 44px;
+  --navbar-logo-padding: 4px;
+  --navbar-logo-glow: 0 0 14px rgba(26, 191, 224, 0.18);
+  --navbar-title-gradient: linear-gradient(135deg, #eef6ff 0%, #7dd3fc 100%);
+
+  /* -- Icon buttons */
+  --navbar-icon-btn-bg: linear-gradient(145deg, #142540 0%, #0e1c30 100%);
+  --navbar-icon-btn-hover-shadow: 0 0 16px rgba(26, 191, 224, 0.3);
+  --navbar-user-icon-bg: linear-gradient(
+    135deg,
+    #00f2fe 0%,
+    #4facfe 55%,
+    #7c5cf6 100%
+  );
+  --navbar-user-icon-glow: 0 0 20px rgba(26, 191, 224, 0.4);
+
+  /* -- Notification badge */
+  --navbar-badge-bg: #f87171;
+  --navbar-badge-border: #0b1525;
+  --navbar-badge-glow: 0 0 8px rgba(248, 113, 113, 0.6);
+
+  /*=========================================================
+    Search Bar
+  ==========================================================*/
+  --search-bar-width: 640px;
+  --search-bar-height: 42px;
+  --search-bar-bg: linear-gradient(
+    145deg,
+    rgba(13, 25, 45, 0.9),
+    rgba(10, 20, 36, 0.9)
+  );
+  --search-bar-radius: 999px;
+  --search-bar-focus-shadow: 0 0 0 3px rgba(26, 191, 224, 0.15),
+    0 0 18px rgba(26, 191, 224, 0.25);
 }

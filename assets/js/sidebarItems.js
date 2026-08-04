@@ -128,6 +128,26 @@ const ACADEMIC_MANAGEMENT_DATA = [
   },
 ];
 
+const SIDEBAR_ICONS = {
+  "layout-dashboard": "fa-solid fa-gauge-high",
+  "graduation-cap": "fa-solid fa-chalkboard-user",
+  users: "fa-solid fa-users",
+  "book-open": "fa-solid fa-book-open",
+  library: "fa-solid fa-book",
+  "building-2": "fa-solid fa-building-columns",
+  school: "fa-solid fa-school",
+  building: "fa-solid fa-building",
+  "door-open": "fa-solid fa-door-open",
+  "calendar-plus": "fa-solid fa-calendar-plus",
+  "calendar-days": "fa-solid fa-calendar-days",
+  clock: "fa-solid fa-clock",
+  "calendar-heart": "fa-solid fa-umbrella-beach",
+  "calendar-range": "fa-solid fa-calendar-week",
+  "calendar-check": "fa-solid fa-calendar-check",
+  "file-bar-chart": "fa-solid fa-chart-column",
+  bell: "fa-solid fa-bell",
+};
+
 const sidebar = document.querySelector(".sidebar-nav");
 
 ACADEMIC_MANAGEMENT_DATA.forEach((section) => {
@@ -142,18 +162,19 @@ ACADEMIC_MANAGEMENT_DATA.forEach((section) => {
 
   section.items.forEach((item) => {
     const li = document.createElement("li");
-    li.className = "sidebar-description";
 
     const link = document.createElement("a");
     link.href = item.href;
     link.className = `nav-link${item.active ? " active" : ""}`;
 
-    const dot = document.createElement("span");
-    dot.className = "dot";
-    dot.textContent = "•";
+    const icon = document.createElement("i");
+    icon.className = SIDEBAR_ICONS[item.icon] || "fa-solid fa-circle";
 
-    link.appendChild(dot);
-    link.append(" " + item.label);
+    const label = document.createElement("span");
+    label.textContent = item.label;
+
+    link.appendChild(icon);
+    link.appendChild(label);
 
     li.appendChild(link);
     ul.appendChild(li);

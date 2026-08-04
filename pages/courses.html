@@ -4,12 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Courses</title>
-    <link rel="icon" href="../assets/images/favi.png" />
+    <link rel="icon" href="../assets/images/logo.png" />
     <link rel="stylesheet" href="../assets/css/styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
     <link
@@ -23,10 +23,10 @@
 
       <header class="navbar">
         <div class="left-section">
-          <div class="icon">C</div>
-          <div class="icon-heading">
-            <h1>Chronos</h1>
-            <h4>LMS</h4>
+          <img src="../assets/images/logo.png" alt="Logo" class="navbar-logo" />
+          <div class="navbar-brand">
+            <h3>Learning Management System</h3>
+            <span>Time Table System</span>
           </div>
         </div>
 
@@ -43,13 +43,14 @@
 
         <div class="right-section">
           <div class="notification small-box">
-            <i class="fa-regular fa-bell"></i>
+            <i class="fa-solid fa-bell"></i>
+            <span class="notification-badge"></span>
           </div>
           <div class="settings small-box">
-            <i class="fa-solid fa-cog"></i>
+            <i class="fa-solid fa-gear"></i>
           </div>
-          <div class="profile-icon small-box">
-            <i class="fa-regular fa-circle-user"></i>
+          <div class="profile-icon small-box clr">
+            <i class="fa-solid fa-user"></i>
           </div>
         </div>
       </header>
@@ -70,9 +71,7 @@
                 <p>Programs offered by the institution</p>
               </div>
             </div>
-            <div class="add-courses">
-              <button class="" add-course>+ Add Courses</button>
-            </div>
+            <button class="add-courses">+ Add Courses</button>
           </div>
 
           <!------------------ Search Section ---------------->
