@@ -12,41 +12,84 @@
       href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
   </head>
   <body>
     <div class="app-layout">
       <!------------------ Navbar ---------------->
 
       <header class="navbar">
-        <div class="search-box">
-          <div class="input-search">
-            <input type="text" placeholder="Search anything..." />
+        <div class="left-section">
+          <img src="../assets/images/logo.png" alt="Logo" class="navbar-logo" />
+          <div class="navbar-brand">
+            <h3>LMS</h3>
+            <span>Time Table System</span>
           </div>
-          <div class="search-icon">
-            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+        <div class="middle-section">
+          <div class="search-box">
+            <div class="input-search">
+              <input type="text" placeholder="Search anything..." />
+            </div>
+            <div class="search-icon">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
           </div>
         </div>
-        <div class="notification small-box">
-          <i class="fa-regular fa-bell"></i>
-        </div>
-        <div class="settings small-box">
-          <i class="fa-solid fa-cog"></i>
-        </div>
-        <div class="profile-icon small-box">
-          <i class="fa-regular fa-circle-user"></i>
+
+        <div class="right-section">
+          <div class="notification small-box">
+            <i class="fa-solid fa-bell"></i>
+            <span class="notification-badge"></span>
+          </div>
+          <div class="settings small-box">
+            <i class="fa-solid fa-gear"></i>
+          </div>
+          <div class="profile-icon small-box clr">
+            <i class="fa-solid fa-user"></i>
+          </div>
         </div>
       </header>
 
       <!------------------ Sidebar ---------------->
-      <div class="courses-body">
+      <div class="container-body">
         <aside class="sidebar">
           <nav class="sidebar-nav"></nav>
         </aside>
 
         <!-- MAJOR SECTION -->
-        <main class="major"></main>
+        <main class="body-major">
+          <!------------------ body-major-head ---------------->
+          <div class="body-major-head">
+            <div class="global-container">
+              <div class="global-heading">Subjects</div>
+              <div class="global-description">
+                <p>Individual subjects tied to courses.</p>
+              </div>
+            </div>
+            <label for="modal-toggle" class="global-button">+ Add Subject</label>
+          </div>
+
+          <!------------------ Search Section ---------------->
+          <div class="global-search">
+            <div class="search-box">
+              <div class="input-search">
+                <input type="text" placeholder="Search anything..." />
+              </div>
+              <div class="search-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </div>
+            </div>
+          </div>
+
+        </main>
       </div>
     </div>
+
 
     <script src="../assets/js/sidebarItems.js"></script>
   </body>

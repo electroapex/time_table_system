@@ -25,7 +25,7 @@
         <div class="left-section">
           <img src="../assets/images/logo.png" alt="Logo" class="navbar-logo" />
           <div class="navbar-brand">
-            <h3>Learning Management System</h3>
+            <h3>LMS</h3>
             <span>Time Table System</span>
           </div>
         </div>
@@ -65,17 +65,19 @@
         <main class="body-major">
           <!------------------ body-major-head ---------------->
           <div class="body-major-head">
-            <div class="courses-container">
-              <div class="courses">Courses</div>
-              <div class="programs">
-                <p>Programs offered by the institution</p>
+            <div class="global-container courses">
+              <div class="global-heading courses">Courses</div>
+              <div class="global-description courses">
+                <p>Programs offered by the institution.</p>
               </div>
             </div>
-            <button class="add-courses">+ Add Courses</button>
+            <label for="modal-toggle" class="global-button courses"
+              >+ Add Course</label
+            >
           </div>
 
           <!------------------ Search Section ---------------->
-          <div class="courses-search">
+          <div class="global-search courses">
             <div class="search-box">
               <div class="input-search">
                 <input type="text" placeholder="Search anything..." />
@@ -160,6 +162,85 @@
             </table>
           </div>
         </main>
+      </div>
+    </div>
+
+    <!------------------ Dialogue Box ---------------->
+    <input type="checkbox" id="modal-toggle" class="modal-toggle-input" />
+
+    <div class="modal-backdrop">
+      <label for="modal-toggle" class="backdrop-overlay-close"></label>
+
+      <!------------------ Centered Modal Card ---------------->
+      <div class="modal-card">
+        <!-- MODAL HEADER -->
+        <div class="modal-header">
+          <div>
+            <h2 class="modal-title">Add Course</h2>
+            <p class="modal-subtitle">Fill in the details below.</p>
+          </div>
+
+          <!-------------- Top-right "X" button -------------->
+          <label for="modal-toggle" class="modal-close-btn" title="Close"
+            >&times;</label
+          >
+        </div>
+        <!------------------ MODAL FORM BODY ---------------->
+        <form class="modal-form" onsubmit="return false;">
+          <!--------------- Course Name ---------------->
+          <div class="form-group">
+            <label class="form-label">COURSE NAME</label>
+            <input
+              type="text"
+              class="form-input"
+              placeholder="e.g. B.Sc Computer Science"
+              required
+            />
+          </div>
+
+          <!--------------- Course Code ---------------->
+          <div class="form-group">
+            <label class="form-label">CODE</label>
+            <input type="text" class="form-input" placeholder="BSCS" required />
+          </div>
+
+          <!-------------- Department Select Dropdown ------------>
+          <div class="form-group">
+            <label class="form-label">DEPARTMENT</label>
+            <select class="form-select" required>
+              <option value="Computer Science">Computer Science</option>
+              <option value="Information Technology">
+                Information Technology
+              </option>
+              <option value="Data Science">Data Science</option>
+              <option value="Cyber Security">Cyber Security</option>
+            </select>
+          </div>
+
+          <!--------------- Duration Select Dropdown -------------->
+          <div class="form-group">
+            <label class="form-label">DURATION</label>
+            <select class="form-select" required>
+              <option value="3 years">3 years</option>
+              <option value="4 years">4 years</option>
+              <option value="2 years">2 years</option>
+            </select>
+          </div>
+
+          <!-------------- Total Semesters ------------->
+          <div class="form-group">
+            <label class="form-label">TOTAL SEMESTERS</label>
+            <input type="number" class="form-input" value="6" required />
+          </div>
+
+          <!-- FOOTER ACTIONS (Spans across both columns at the bottom) -->
+          <div class="modal-actions">
+            <!------------ Cancel Button ----------->
+            <label for="modal-toggle" class="btn-cancel">Cancel</label>
+            <!------------ Save Course Button ----------->
+            <label for="modal-toggle" class="btn-submit">Save Course</label>
+          </div>
+        </form>
       </div>
     </div>
 

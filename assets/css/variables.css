@@ -12,10 +12,19 @@
   --card-bg: linear-gradient(145deg, #0f1c30 0%, #0c1828 100%);
   --tt-item-bg: linear-gradient(145deg, #0b1525 0%, #081220 100%);
   --table-tr: linear-gradient(145deg, #0d1a2d 0%, #081220 100%);
+  --modal-card-bg: #0d1527;
+  --input-bg: #131c31;
+  --close-btn-bg: rgba(255, 255, 255, 0.03);
+  --close-btn-hover-bg: rgba(255, 255, 255, 0.1);
+  --cancel-btn-bg: rgba(255, 255, 255, 0.04);
+  --cancel-btn-hover-bg: rgba(255, 255, 255, 0.1);
+  --backdrop-bg: rgba(6, 11, 25, 0.4);
 
   /* -- Borders */
   --border: #1e3a5a;
   --border-2: #2a4a6e;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-input: rgba(255, 255, 255, 0.08);
 
   /* -- Radii */
   --radius: 16px;
@@ -30,6 +39,9 @@
   --muted: #5a7a9a;
   --sidenav-heading: #486581;
   --bullet-dot: #486581;
+  --text-white: #ffffff;
+  --text-label: #94a3b8;
+  --text-placeholder: rgba(255, 255, 255, 0.3);
 
   /*=========================================================
     Brand / Accent
@@ -40,6 +52,8 @@
   --primary-soft: rgba(26, 191, 224, 0.04);
   --primary-border-soft: rgba(26, 191, 224, 0.35);
   --accent: #5eead4;
+  --accent-focus: #4facfe;
+  --focus-glow: rgba(79, 172, 254, 0.15);
   --icons: linear-gradient(135deg, #19b5a7 20%, #09ac9e 60%, #34d399 100%);
   --icons-bg: linear-gradient(
     135deg,
@@ -47,6 +61,7 @@
     #4facfe 40%,
     rgb(174, 49, 132) 100%
   );
+  --submit-btn-bg: linear-gradient(135deg, #00f2fe 0%, #4facfe 50%, #f093fb 100%);
 
   /*=========================================================
     Table Buttons
@@ -67,6 +82,7 @@
     Motion
   ==========================================================*/
   --transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: all 0.2s ease;
 
   /*=========================================================
     Typography
@@ -131,11 +147,15 @@
   --card-hover-shadow: 0 4px 20px rgba(26, 191, 224, 0.06);
 
   /*=========================================================
-    Courses Page
+    Courses Page & Dialogue Box
   ==========================================================*/
   --add-course-shadow: 0 6px 20px rgba(240, 147, 251, 0.4);
   --table-stripe: rgba(0, 0, 0, 0.18);
   --table-row-hover: rgba(255, 255, 255, 0.03);
+  --modal-card-shadow: 0 20px 50px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  --submit-btn-shadow: 0 4px 15px rgba(0, 242, 254, 0.3);
+  --submit-btn-hover-shadow: 0 6px 20px rgba(240, 147, 251, 0.45);
+  --backdrop-blur: blur(6px);
 
   /*=========================================================
     Navbar
