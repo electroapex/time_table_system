@@ -71,7 +71,9 @@
                 <p>Enrolled Students across departments.</p>
               </div>
             </div>
-            <label for="modal-toggle" class="global-button">+ Add Student</label>
+            <label for="modal-toggle" class="global-button"
+              >+ Add Student</label
+            >
           </div>
 
           <!------------------ Search Section ---------------->
@@ -86,11 +88,125 @@
             </div>
           </div>
 
+          <!-- TABLE CONTAINER CARD -->
+          <div class="table-card">
+            <table class="global-table students-table">
+              <thead>
+                <tr>
+                  <th>NAME</th>
+                  <th>EMAIL</th>
+                  <th>DEPARTMENT</th>
+                  <th>SEMESTER</th>
+                  <th>ATTENDANCE</th>
+                  <th>STATUS</th>
+                  <th class="text-right">ACTIONS</th>
+                </tr>
+              </thead>
+              <tbody id="studentsTableBody">
+                <tr>
+                  <td>
+                    <div class="item-primary-title">John Doe</div>
+                    <div class="item-sub-title">CS23001</div>
+                  </td>
+                  <td>john@student.edu</td>
+                  <td>Computer Science</td>
+                  <td>Sem 3 - A</td>
+                  <td class="attendance-val">92%</td>
+                  <td><span class="status-badge-container"></span></td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="item-primary-title">Jane Smith</div>
+                    <div class="item-sub-title">CS23002</div>
+                  </td>
+                  <td>jane@student.edu</td>
+                  <td>Computer Science</td>
+                  <td>Sem 3 - A</td>
+                  <td class="attendance-val">88%</td>
+                  <td><span class="status-badge-container"></span></td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="item-primary-title">Ravi Kumar</div>
+                    <div class="item-sub-title">MA23010</div>
+                  </td>
+                  <td>ravi@student.edu</td>
+                  <td>Mathematics</td>
+                  <td>Sem 3 - B</td>
+                  <td class="attendance-val">76%</td>
+                  <td><span class="status-badge-container"></span></td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="item-primary-title">Mei Chen</div>
+                    <div class="item-sub-title">PH23004</div>
+                  </td>
+                  <td>mei@student.edu</td>
+                  <td>Physics</td>
+                  <td>Sem 3 - A</td>
+                  <td class="attendance-val">55%</td>
+                  <td><span class="status-badge-container"></span></td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="item-primary-title">Aisha Khan</div>
+                    <div class="item-sub-title">BB23020</div>
+                  </td>
+                  <td>aisha@student.edu</td>
+                  <td>Business Studies</td>
+                  <td>Sem 3 - C</td>
+                  <td class="attendance-val">81%</td>
+                  <td><span class="status-badge-container"></span></td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="item-primary-title">Diego Rivera</div>
+                    <div class="item-sub-title">CS23050</div>
+                  </td>
+                  <td>diego@student.edu</td>
+                  <td>Computer Science</td>
+                  <td>Sem 3 - B</td>
+                  <td class="attendance-val">69%</td>
+                  <td><span class="status-badge-container"></span></td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </main>
       </div>
     </div>
 
-
+    <!-- Include JavaScript at the end of body -->
     <script src="../assets/js/sidebarItems.js"></script>
+    <script src="../assets/js/students.js"></script>
   </body>
 </html>

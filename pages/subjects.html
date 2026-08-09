@@ -71,7 +71,9 @@
                 <p>Individual subjects tied to courses.</p>
               </div>
             </div>
-            <label for="modal-toggle" class="global-button">+ Add Subject</label>
+            <label for="modal-toggle" class="global-button"
+              >+ Add Subject</label
+            >
           </div>
 
           <!------------------ Search Section ---------------->
@@ -86,10 +88,175 @@
             </div>
           </div>
 
+          <!-- TABLE CONTAINER CARD -->
+          <div class="table-card">
+            <table class="global-table subjects-table">
+              <thead>
+                <tr>
+                  <th>NAME</th>
+                  <th>COURSE</th>
+                  <th>DEPARTMENT</th>
+                  <th>CREDITS</th>
+                  <th>SEM</th>
+                  <th class="text-right">ACTIONS</th>
+                </tr>
+              </thead>
+              <tbody id="subjectsTableBody">
+                <tr>
+                  <td>
+                    <div class="item-primary-title">Data Structures</div>
+                    <div class="item-sub-title">CS201</div>
+                  </td>
+                  <td>B.Sc Computer Science</td>
+                  <td>Computer Science</td>
+                  <td>4</td>
+                  <td>2</td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="item-primary-title">Algorithms</div>
+                    <div class="item-sub-title">CS301</div>
+                  </td>
+                  <td>B.Sc Computer Science</td>
+                  <td>Computer Science</td>
+                  <td>4</td>
+                  <td>3</td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="item-primary-title">Operating Systems</div>
+                    <div class="item-sub-title">CS303</div>
+                  </td>
+                  <td>B.Sc Computer Science</td>
+                  <td>Computer Science</td>
+                  <td>3</td>
+                  <td>3</td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="item-primary-title">Database Systems</div>
+                    <div class="item-sub-title">CS304</div>
+                  </td>
+                  <td>B.Sc Computer Science</td>
+                  <td>Computer Science</td>
+                  <td>4</td>
+                  <td>3</td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="item-primary-title">Linear Algebra</div>
+                    <div class="item-sub-title">MA201</div>
+                  </td>
+                  <td>B.Sc Mathematics</td>
+                  <td>Mathematics</td>
+                  <td>3</td>
+                  <td>2</td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="item-primary-title">Calculus III</div>
+                    <div class="item-sub-title">MA301</div>
+                  </td>
+                  <td>B.Sc Mathematics</td>
+                  <td>Mathematics</td>
+                  <td>4</td>
+                  <td>3</td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="item-primary-title">Quantum Physics</div>
+                    <div class="item-sub-title">PH301</div>
+                  </td>
+                  <td>B.Sc Physics</td>
+                  <td>Physics</td>
+                  <td>4</td>
+                  <td>3</td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="item-primary-title">Physics Lab</div>
+                    <div class="item-sub-title">PH302</div>
+                  </td>
+                  <td>B.Sc Physics</td>
+                  <td>Physics</td>
+                  <td>2</td>
+                  <td>3</td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="item-primary-title">Marketing</div>
+                    <div class="item-sub-title">BB201</div>
+                  </td>
+                  <td>BBA</td>
+                  <td>Business Studies</td>
+                  <td>3</td>
+                  <td>2</td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <div class="item-primary-title">Finance</div>
+                    <div class="item-sub-title">BB301</div>
+                  </td>
+                  <td>BBA</td>
+                  <td>Business Studies</td>
+                  <td>3</td>
+                  <td>3</td>
+                  <td class="text-right">
+                    <button class="btn-action btn-edit">Edit</button>
+                    <button class="btn-action btn-delete">Delete</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </main>
       </div>
     </div>
-
 
     <script src="../assets/js/sidebarItems.js"></script>
   </body>

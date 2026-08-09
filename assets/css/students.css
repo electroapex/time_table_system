@@ -1,0 +1,43 @@
+/*=========================================================
+  STUDENTS PAGE SPECIFIC STYLES (students.css)
+==========================================================*/
+
+/* Minimum Width for the 7-Column Students Table */
+.students-table {
+  min-width: 850px;
+}
+
+/* Column Alternating Striping for 7-Column Layout (Cols 2, 4, 6) */
+.students-table th:nth-child(2),
+.students-table td:nth-child(2),
+.students-table th:nth-child(4),
+.students-table td:nth-child(4),
+.students-table th:nth-child(6),
+.students-table td:nth-child(6) {
+  background-color: var(--table-stripe);
+}
+
+/* Status Badge Base Styling */
+.badge-status {
+  display: inline-block;
+  padding: 4px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  border-radius: 20px;
+  text-transform: lowercase;
+  text-align: center;
+}
+
+/* Active Status (Greenish Cyan) */
+.badge-status.active {
+  color: var(--status-active-clr);
+  background: var(--status-active-bg);
+  border: 1px solid var(--status-active-border);
+}
+
+/* Inactive Status (Reddish Pink) */
+.badge-status.inactive {
+  color: var(--status-inactive-clr);
+  background: var(--status-inactive-bg);
+  border: 1px solid var(--status-inactive-border);
+}

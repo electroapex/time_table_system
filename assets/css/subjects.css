@@ -1,0 +1,18 @@
+/*=========================================================
+  SUBJECTS PAGE SPECIFIC STYLES (subjects.css)
+==========================================================*/
+
+/* Minimum Width for 6-Column Subjects Table */
+.subjects-table {
+  min-width: 800px;
+}
+
+/* Column Alternating Striping for 6-Column Layout (Cols 2 & 4) */
+.subjects-table th:nth-child(2),
+.subjects-table td:nth-child(2),
+.subjects-table th:nth-child(4),
+.subjects-table td:nth-child(4),
+.subjects-table th:nth-child(6),
+.subjects-table td:nth-child(6) {
+  background-color: var(--table-stripe);
+}

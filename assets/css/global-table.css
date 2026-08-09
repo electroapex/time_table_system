@@ -1,0 +1,150 @@
+/*=========================================================
+  GLOBAL TABLE COMPONENT STYLES (global-table.css)
+==========================================================*/
+
+/*---------------- TABLE CONTAINER CARD --------------------*/
+.table-card {
+  width: 100%;
+  background: var(--tt-item-bg);
+  border: 1.5px solid var(--border-2);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-top: 14px;
+  position: relative;
+  z-index: 1;
+  overflow-x: auto;
+}
+
+/*---------------- BASE TABLE STRUCTURE --------------------*/
+.global-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+/* Header Styling */
+.global-table th {
+  padding: 14px 18px;
+  font-size: 1em;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  border-bottom: 1.5px solid var(--border-2);
+  color: var(--text-2);
+}
+
+/* Cell Styling */
+.global-table td {
+  padding: 14px 18px;
+  font-size: 0.92em;
+  color: var(--text-2);
+  border-bottom: 1px solid var(--border-2);
+  vertical-align: middle;
+}
+
+/* Remove Border from Last Row */
+.global-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Row Background & Hover States */
+.global-table tbody tr {
+  background-color: var(--table-tr);
+  transition: background-color var(--transition);
+}
+
+.global-table tbody tr:hover {
+  background: var(--table-row-hover);
+}
+
+/*---------------- TWO-ROW TYPOGRAPHY IN CELLS --------------------*/
+.item-primary-title {
+  color: var(--text);
+  font-weight: 600;
+  font-size: 1.02em;
+  margin-bottom: 2px;
+  line-height: 1.2;
+}
+
+.item-sub-title {
+  color: var(--text-2);
+  font-size: 0.85em;
+  font-weight: 500;
+}
+/*---------------- TABLE ACTION BUTTONS --------------------*/
+.btn-action {
+  background: transparent;
+  border: 1.5px solid var(--tbl-btn-border);
+  border-radius: var(--radius-xs);
+  padding: 5px 12px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-left: 6px;
+  transition: all var(--transition);
+  position: relative;
+  z-index: 10;
+  pointer-events: auto;
+}
+
+/* Edit Button Variant */
+.btn-edit {
+  color: var(--btn-edit);
+  border-color: var(--btn-edit-border);
+}
+
+.btn-edit:hover {
+  background: var(--btn-ed-active-bg);
+  border-color: var(--btn-ed-border);
+  color: var(--btn-ed-active);
+}
+
+/* Delete Button Variant */
+.btn-delete {
+  color: var(--btn-delete);
+  border-color: var(--btn-delete-border);
+}
+
+.btn-delete:hover {
+  background: var(--btn-dlt-active-bg);
+  border-color: var(--btn-dlt-border);
+  color: var(--btn-dlt-active);
+}
+
+/*=========================================================
+  RESPONSIVE: GLOBAL TABLES
+==========================================================*/
+
+/* Desktops & Large Displays */
+@media (max-width: 1200px) {
+  .table-card {
+    margin-top: 12px;
+  }
+}
+
+/* Laptops & Small Desktops */
+@media (max-width: 1024px) {
+  .global-table th,
+  .global-table td {
+    padding: 12px 16px;
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  .table-card {
+    margin-top: 10px;
+  }
+}
+
+/* Mobile Phones */
+@media (max-width: 480px) {
+  .global-table th,
+  .global-table td {
+    padding: 12px 14px;
+  }
+  
+  .btn-action {
+    padding: 5px 10px;
+    margin-left: 4px;
+  }
+}

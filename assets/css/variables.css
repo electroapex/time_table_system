@@ -77,6 +77,12 @@
   --btn-dlt-active: #ffffff;
   --btn-dlt-active-bg: rgba(248, 113, 113, 0.15);
   --btn-dlt-border: #f87171;
+  --status-active-clr: #00f2fe;
+  --status-active-bg: rgba(0, 242, 254, 0.12);
+  --status-active-border: rgba(0, 242, 254, 0.3);
+  --status-inactive-clr: #ff4b72;
+  --status-inactive-bg: rgba(255, 75, 114, 0.12);
+  --status-inactive-border: rgba(255, 75, 114, 0.3);
 
   /*=========================================================
     Motion

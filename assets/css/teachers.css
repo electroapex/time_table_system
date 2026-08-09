@@ -1,0 +1,16 @@
+/*=========================================================
+  TEACHERS PAGE SPECIFIC STYLES (teachers.css)
+==========================================================*/
+
+/* Minimum Width for 4-Column Teachers Table */
+.teachers-table {
+  min-width: 650px;
+}
+
+/* Column Alternating Striping for 4-Column Layout (Column 2) */
+.teachers-table th:nth-child(2),
+.teachers-table td:nth-child(2),
+.teachers-table th:nth-child(4),
+.teachers-table td:nth-child(4) {
+  background-color: var(--table-stripe);
+}
